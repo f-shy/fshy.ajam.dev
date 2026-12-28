@@ -13,7 +13,7 @@
     "smoke": "node worker/test/smoke.mjs"
   },
   "dependencies": {
-    "minisearch": "7.2.0",
+    "minisearch": "7.3.0",
     "sql.js": "1.16.0"
   },
   "devDependencies": {
